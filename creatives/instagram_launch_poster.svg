@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050d1d"/><stop offset=".55" stop-color="#0b2450"/><stop offset="1" stop-color="#123f78"/></linearGradient>
+ <linearGradient id="phone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#244c7d"/><stop offset=".5" stop-color="#071426"/><stop offset="1" stop-color="#050914"/></linearGradient>
+ <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102e58"/><stop offset=".5" stop-color="#087bd1"/><stop offset="1" stop-color="#07152e"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1080" height="1350" fill="url(#bg)"/>
+<circle cx="780" cy="650" r="330" fill="#168cff" opacity=".23" filter="url(#glow)"/>
+<path d="M0 1000 Q300 850 600 1010 T1080 970 L1080 1350 L0 1350Z" fill="#071326" opacity=".55"/>
+<text x="75" y="105" fill="#ffffff" font-family="Arial,sans-serif" font-size="48" font-weight="bold" letter-spacing="9">NOVA</text>
+<text x="75" y="220" fill="#ffffff" font-family="Arial,sans-serif" font-size="75" font-weight="bold">GAME ON.</text>
+<text x="75" y="305" fill="#55b6ff" font-family="Arial,sans-serif" font-size="75" font-weight="bold">LEVEL UP.</text>
+<text x="78" y="365" fill="#d6e7ff" font-family="Arial,sans-serif" font-size="29">Meet the NOVA X1 gaming-ready concept.</text>
+<!-- phone hero -->
+<g transform="translate(650 420) rotate(8 170 330)">
+ <rect x="0" y="0" width="350" height="690" rx="54" fill="#8eb7e8" opacity=".22"/>
+ <rect x="12" y="12" width="326" height="666" rx="48" fill="url(#phone)" stroke="#8fcaff" stroke-width="5"/>
+ <rect x="28" y="30" width="294" height="630" rx="37" fill="url(#screen)"/>
+ <rect x="137" y="42" width="76" height="11" rx="6" fill="#263e60"/>
+ <circle cx="78" cy="105" r="27" fill="#172d50" stroke="#6abaff" stroke-width="4"/><circle cx="78" cy="105" r="11" fill="#4c9ce8"/>
+ <circle cx="143" cy="105" r="27" fill="#172d50" stroke="#6abaff" stroke-width="4"/><circle cx="143" cy="105" r="11" fill="#4c9ce8"/>
+ <circle cx="78" cy="170" r="27" fill="#172d50" stroke="#6abaff" stroke-width="4"/><circle cx="78" cy="170" r="11" fill="#4c9ce8"/>
+ <path d="M45 500 Q110 355 180 455 T305 430 L305 630 L45 630Z" fill="#0a4c92" opacity=".75"/>
+ <path d="M45 530 L305 330 L305 390 L45 590Z" fill="#30a9ff" opacity=".35"/>
+ <circle cx="180" cy="425" r="85" fill="#1d83d9" opacity=".35"/>
+ <text x="175" y="455" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="40" font-weight="bold">X1</text>
+</g>
+<!-- feature panel -->
+<text x="75" y="485" fill="#55b6ff" font-family="Arial,sans-serif" font-size="25" font-weight="bold" letter-spacing="3">MADE FOR THE GRIND</text>
+<g font-family="Arial,sans-serif">
+ <circle cx="91" cy="555" r="10" fill="#55b6ff"/><text x="120" y="565" fill="#ffffff" font-size="31" font-weight="bold">120 Hz AMOLED</text><text x="120" y="600" fill="#a9c9ee" font-size="21">Ultra-smooth visuals</text>
+ <circle cx="91" cy="665" r="10" fill="#55b6ff"/><text x="120" y="675" fill="#ffffff" font-size="31" font-weight="bold">8 GB RAM + 5G</text><text x="120" y="710" fill="#a9c9ee" font-size="21">Responsive everyday play</text>
+ <circle cx="91" cy="775" r="10" fill="#55b6ff"/><text x="120" y="785" fill="#ffffff" font-size="31" font-weight="bold">Game Boost Mode</text><text x="120" y="820" fill="#a9c9ee" font-size="21">Gaming performance concept</text>
+ <circle cx="91" cy="885" r="10" fill="#55b6ff"/><text x="120" y="895" fill="#ffffff" font-size="31" font-weight="bold">Vapor-Cooling Design</text><text x="120" y="930" fill="#a9c9ee" font-size="21">Concept thermal management</text>
+</g>
+<rect x="72" y="1030" width="936" height="2" fill="#4b91d1" opacity=".55"/>
+<text x="75" y="1100" fill="#ffffff" font-family="Arial,sans-serif" font-size="29" font-weight="bold">5,000 mAh BATTERY  •  STEREO SOUND</text>
+<text x="75" y="1150" fill="#a9c9ee" font-family="Arial,sans-serif" font-size="23">Concept specifications for an academic campaign.</text>
+<text x="75" y="1245" fill="#55b6ff" font-family="Arial,sans-serif" font-size="34" font-weight="bold">NOVA X1</text>
+<text x="75" y="1295" fill="#ffffff" font-family="Arial,sans-serif" font-size="25">POWER YOUR WORLD. CAPTURE EVERY MOMENT.</text>
+</svg>
